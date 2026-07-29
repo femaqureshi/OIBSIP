@@ -1,6 +1,7 @@
 # FeemaFoods — Pizza Delivery & Inventory Management System (Level 3)
 
 A production-grade MERN stack pizza delivery platform featuring user/admin role-based authentication, a 4-step custom pizza builder, real-time order tracking, and automated inventory management.
+Demo: http://localhost:5173/login
 
 ## Tech Stack
 * **Frontend:** React (Vite), Tailwind CSS, React Router, Axios, Lucide Icons, Recharts
